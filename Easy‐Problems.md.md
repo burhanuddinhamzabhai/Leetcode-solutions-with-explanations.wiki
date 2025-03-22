@@ -2,8 +2,7 @@
 
 This page lists all **easy-level LeetCode problems** with structured solutions.  
 
-| Problem | Solution | Explanation |
-|---------|---------|-------------|
-| [Two Sum](../blob/main/easy/two-sum.md) | [Code](../blob/main/easy/two-sum.md) | Uses HashMap for O(n) solution. |
+## List of Problems  
 
-🔹 More problems coming soon!
+- [Two Sum](../blob/main/easy/Two-Sum.md)  
+- More problems coming soon!
