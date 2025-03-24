@@ -12,7 +12,7 @@ Welcome to the **LeetCode Solutions** Wiki! This repository provides **well-stru
    - Code implementation
    - Edge case handling
    - Time & space complexity  
-3. Refer to [Problem-Solving Patterns](./Problem-Solving-Patterns.md) to improve your approach.  
+3. Refer to [Problem-Solving Patterns](./Problem‐Solving‐Patterns.md) to improve your approach.  
 4. Check out [Best Practices](./Best-Practices.md) to write optimized code.  
 
 🚀 Start coding and sharpen your problem-solving skills!
