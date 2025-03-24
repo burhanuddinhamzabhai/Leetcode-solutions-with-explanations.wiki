@@ -4,5 +4,5 @@ This page lists all **easy-level LeetCode problems** with structured solutions.
 
 ## List of Problems  
 
-- [Two Sum](../blob/main/easy/Two-Sum.md)  
+- [Two Sum](../blob/main/easy/two-sum.md)  
 - More problems coming soon!
