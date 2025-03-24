@@ -4,7 +4,7 @@ Welcome to the **LeetCode Solutions** Wiki! This repository provides **well-stru
 
 ## 🔹 How to Use This Repository  
 1. Browse problems categorized by difficulty:  
-   - [Easy Problems](./Easy-Problems.md)  
+   - [Easy Problems](Easy-Problems.md)  
    - [Medium Problems](./Medium-Problems.md)  
    - [Hard Problems](./Hard-Problems.md)  
 2. Each problem includes:
